@@ -30,8 +30,9 @@ Every page has Open Graph and Twitter Card tags, a canonical URL and an Apple to
 schema.org Organization data. All pages share one card image: `assets/og-image.png` (1200×630 PNG, about 150 KB, under WhatsApp's
 ~300 KB limit).
 
-- The tags use absolute URLs on **https://smarthub.qa/**. If the site is hosted on a different domain, replace
-  `https://smarthub.qa/` in the four pages.
+- The tags use absolute URLs on the GitHub Pages site, **https://samehbilal.github.io/smarthub/**. The share image has
+  to exist at that address, or WhatsApp shows no picture. When the site moves to smarthub.qa, replace
+  `https://samehbilal.github.io/smarthub/` with `https://smarthub.qa/` in the four pages.
 - To change the card, edit `assets/og/og-image.html`, start the local server, then run
   `powershell -File assets/og/render.ps1`. It also renders `assets/apple-touch-icon.png`.
 - WhatsApp and Facebook cache previews. After deploying, paste the URL into the
