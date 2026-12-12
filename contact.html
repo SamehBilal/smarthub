@@ -2,137 +2,191 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — SmartHub International Trading</title>
+  <title>Contact — Smart International Trading</title>
   <meta name="description" content="Get in touch with SmartHub in Doha, Qatar. Building 62, Street 794, Zone 53. +974 3300 7797 · info@smarthub.qa">
-  <meta name="theme-color" content="#000000">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<header class="nav">
-  <div class="container">
-    <a href="index.html" class="logo" aria-label="SmartHub home"><span class="logo-mark">S</span>SmartHub</a>
-    <nav class="nav-links" aria-label="Primary">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 10.189V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.188-3.639a2 2 0 0 0-1.624 0L3 14a11.6 11.6 0 0 0 2.81 7.76"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-beef" viewBox="0 0 24 24"><circle cx="12.5" cy="8.5" r="2.5"/><path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z"/><path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Smart International Trading — home"><img class="logo-img" src="assets/logo-white.png" alt="Smart International Trading" width="132" height="30"></a>
+    <nav class="main-nav" aria-label="Primary">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
-      <a href="services.html#buyers">Buyers</a>
-      <a href="services.html#suppliers">Suppliers</a>
+      <a href="services.html">Services</a>
+      <a href="services.html#commodities">Commodities</a>
       <a href="contact.html" aria-current="page">Contact</a>
     </nav>
-    <div class="nav-actions">
-      <a class="nav-phone" href="tel:+97433007797">+974 3300 7797</a>
-      <a class="btn btn--primary" href="contact.html">Start trading</a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="header-actions">
+      <button class="btn btn-ghost btn-icon theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon sun"><use href="#i-sun"/></svg><svg class="icon moon"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-default" href="contact.html">Get in touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <button class="btn btn-outline btn-icon menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="services.html#commodities">Commodities</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-default" href="contact.html">Get in touch</a>
+  </nav>
 </header>
-<div class="mobile-menu">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="services.html#buyers">Buyers</a>
-  <a href="services.html#suppliers">Suppliers</a>
-  <a href="contact.html">Contact</a>
-  <a class="btn btn--primary" href="contact.html">Start trading</a>
-</div>
 
 <main>
-  <section class="hero hero--left glow glow--green glow--left" style="padding-bottom:48px">
-    <div class="container">
-      <span class="badge"><span class="dot dot--pulse"></span>We reply as soon as possible</span>
-      <h1 class="display-xxl">Let's <em>talk</em> trade.</h1>
-      <p class="subtitle">Get in touch with us if you have any queries and we will get back to you as soon as possible.</p>
+  <section class="hero" style="padding-bottom:48px">
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-center">
+      <span class="badge badge-outline badge-pill"><span class="dot dot-ping"></span>We reply as soon as possible</span>
+      <h1 class="h1">Let's talk trade.</h1>
+      <p class="lead">Get in touch with us if you have any queries and we will get back to you as soon as possible.</p>
     </div>
   </section>
 
-  <section class="section" style="border-top:0;padding-top:48px">
-    <div class="container split" style="align-items:start">
-      <form id="contact-form" class="card reveal" style="padding:32px">
-        <h2 class="heading-md">Send us a message</h2>
-        <div class="form">
-          <div class="form-row">
-            <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
-            <div class="field"><label for="company">Company</label><input class="input" id="company" name="company" autocomplete="organization" placeholder="Company name"></div>
-          </div>
-          <div class="form-row">
-            <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
-            <div class="field"><label for="phone">Phone</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+974"></div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="type">I am a</label>
-              <select class="input select" id="type" name="type">
-                <option>Buyer</option>
-                <option>Supplier</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="commodity">Commodity</label>
-              <select class="input select" id="commodity" name="commodity">
-                <option value="">Select…</option>
-                <option>Sugar</option><option>Urea</option><option>Coffee</option><option>Tea</option>
-                <option>White corn</option><option>Yellow corn</option><option>Sesame</option><option>Livestock</option>
-                <option>Other</option>
-              </select>
+  <section class="section-sm" style="padding-top:0">
+    <div class="container split split-contact">
+      <form id="contact-form" class="card reveal">
+        <div class="card-header">
+          <div class="card-title">Send us a message</div>
+          <div class="card-description">Share a few details and our team will follow up.</div>
+        </div>
+        <div class="card-content form">
+          <div class="field">
+            <span class="label">I am a</span>
+            <div class="radio-cards">
+              <label class="radio-card"><input type="radio" name="type" value="Buyer" checked><span><svg class="icon"><use href="#i-search"/></svg>Buyer</span></label>
+              <label class="radio-card"><input type="radio" name="type" value="Supplier"><span><svg class="icon"><use href="#i-trending"/></svg>Supplier</span></label>
+              <label class="radio-card"><input type="radio" name="type" value="Other"><span><svg class="icon"><use href="#i-message"/></svg>Other</span></label>
             </div>
           </div>
-          <div class="field"><label for="message">Message</label><textarea class="textarea" id="message" name="message" required placeholder="Quantities, destination, timelines…"></textarea></div>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
-            <p class="form-note form-status">Submitting opens your email app addressed to info@smarthub.qa.</p>
-            <button class="btn btn--primary" type="submit">Submit now <span class="arrow">→</span></button>
+          <div class="form-row">
+            <div class="field"><label class="label" for="name">Full name</label><input class="input" id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label class="label" for="company">Company</label><input class="input" id="company" name="company" autocomplete="organization" placeholder="Company name"></div>
           </div>
+          <div class="form-row">
+            <div class="field"><label class="label" for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
+            <div class="field"><label class="label" for="phone">Phone</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+974"></div>
+          </div>
+          <div class="field">
+            <label class="label" for="commodity">Commodity</label>
+            <select class="select" id="commodity" name="commodity">
+              <option value="">Select a commodity</option>
+              <option>Sugar</option><option>Urea</option><option>Coffee</option><option>Tea</option>
+              <option>White corn</option><option>Yellow corn</option><option>Sesame</option><option>Livestock</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label class="label" for="message">Message</label><textarea class="textarea" id="message" name="message" required placeholder="Quantities, destination, timelines…"></textarea></div>
+        </div>
+        <div class="card-footer bordered between row-wrap">
+          <p class="xs muted form-status">Submitting opens your email app, addressed to info@smarthub.qa.</p>
+          <button class="btn btn-default" type="submit">Submit now <svg class="icon"><use href="#i-arrow"/></svg></button>
         </div>
       </form>
 
-      <div class="reveal">
-        <dl class="contact-list">
-          <div class="contact-item"><dt>Address</dt><dd>Building 62, Street 794, Zone 53<small>Doha, Qatar</small></dd></div>
-          <div class="contact-item"><dt>Call us</dt><dd><a href="tel:+97433007797">+974 3300 7797</a></dd></div>
-          <div class="contact-item"><dt>Mail us</dt><dd><a href="mailto:info@smarthub.qa">info@smarthub.qa</a></dd></div>
-          <div class="contact-item"><dt>Opening</dt><dd><span class="status"><span class="dot"></span>Sat – Thu, 09:00 – 18:00</span><small>Friday — closed</small></dd></div>
-        </dl>
-
-        <div class="window mt-xl">
-          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span class="mono" style="color:var(--charcoal)">location</span></div>
-          <div class="window-body">
-<pre><span class="tok-k">city</span>     <span class="tok-s">"Doha"</span>
-<span class="tok-k">country</span>  <span class="tok-s">"Qatar"</span>
-<span class="tok-k">zone</span>     <span class="tok-n">53</span>
-<span class="tok-k">street</span>   <span class="tok-n">794</span>
-<span class="tok-k">building</span> <span class="tok-n">62</span>
-<span class="tok-k">tz</span>       <span class="tok-b">"GMT+3"</span></pre>
+      <div class="grid gap-lg">
+        <div class="card reveal">
+          <div class="card-header"><div class="card-title">Contact details</div></div>
+          <div class="card-content">
+            <div class="list-item"><span class="icon-box tint-1"><svg class="icon"><use href="#i-pin"/></svg></span><div><div class="small muted">Address</div><div class="small" style="font-weight:500">Building 62, Street 794, Zone 53, Doha, Qatar</div></div></div>
+            <div class="list-item"><span class="icon-box tint-2"><svg class="icon"><use href="#i-phone"/></svg></span><div><div class="small muted">Call us</div><a class="small" style="font-weight:500" href="tel:+97433007797">+974 3300 7797</a></div></div>
+            <div class="list-item"><span class="icon-box tint-3"><svg class="icon"><use href="#i-mail"/></svg></span><div><div class="small muted">Mail us</div><a class="small" style="font-weight:500" href="mailto:info@smarthub.qa">info@smarthub.qa</a></div></div>
+            <div class="list-item"><span class="icon-box tint-4"><svg class="icon"><use href="#i-clock"/></svg></span><div><div class="small muted">Opening hours</div><div class="small" style="font-weight:500">Sat – Thu, 09:00 – 18:00</div><div class="xs muted">Friday closed</div></div></div>
           </div>
         </div>
-        <a class="btn btn--ghost mt-xl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zone+53+Street+794+Building+62+Doha+Qatar">Open in Google Maps ↗</a>
+
+        <div class="card card-flush reveal">
+          <div class="map-visual" style="border:0;border-radius:0">
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect class="water" x="300" y="0" width="100" height="250"/>
+              <path class="water" d="M300 0 C280 60 310 120 290 180 C280 210 300 240 300 250 L400 250 L400 0Z"/>
+              <g>
+                <rect class="block" x="14" y="14" width="70" height="50" rx="4"/><rect class="block" x="96" y="14" width="80" height="50" rx="4"/><rect class="block" x="188" y="14" width="88" height="50" rx="4"/>
+                <rect class="block" x="14" y="82" width="70" height="72" rx="4"/><rect class="block" x="96" y="82" width="54" height="72" rx="4"/><rect class="block" x="162" y="82" width="54" height="72" rx="4"/><rect class="block" x="228" y="82" width="48" height="72" rx="4"/>
+                <rect class="block" x="14" y="172" width="104" height="64" rx="4"/><rect class="block" x="130" y="172" width="86" height="64" rx="4"/><rect class="block" x="228" y="172" width="48" height="64" rx="4"/>
+              </g>
+              <path class="road road-major" d="M0 73 H290"/>
+              <path class="road road-major" d="M222 0 V250"/>
+              <path class="road road-minor" d="M0 163 H290 M90 0 V250 M156 73 V163"/>
+            </svg>
+            <div class="map-pin"><span class="pin-label">SmartHub · Zone 53</span><span class="pin"></span></div>
+          </div>
+          <div class="card-footer" style="padding:16px 24px">
+            <a class="btn btn-outline btn-block" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zone+53+Street+794+Building+62+Doha+Qatar">Open in Google Maps <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a href="index.html" class="logo"><span class="logo-mark">S</span>SmartHub</a>
-        <p class="tagline">Smart International Trade — empowering global trade, one connection at a time.</p>
+        <a href="index.html" class="brand"><img class="logo-img" src="assets/logo-white.png" alt="Smart International Trading" width="150" height="34"></a>
+        <p class="small muted mt-4" style="max-width:300px">Empowering global trade, one connection at a time. Import and export from Doha, Qatar.</p>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="about.html#team">Team</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div>
         <h4>Services</h4>
-        <ul><li><a href="services.html#buyers">Buyers</a></li><li><a href="services.html#suppliers">Suppliers</a></li><li><a href="services.html#commodities">Commodities</a></li></ul>
+        <ul><li><a href="services.html#buyers">For buyers</a></li><li><a href="services.html#suppliers">For suppliers</a></li><li><a href="services.html#commodities">Commodities</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>
         <ul>
-          <li>Building 62, Street 794, Zone 53<br>Doha, Qatar</li>
+          <li>Building 62, Street 794, Zone 53, Doha, Qatar</li>
           <li><a href="tel:+97433007797">+974 3300 7797</a></li>
           <li><a href="mailto:info@smarthub.qa">info@smarthub.qa</a></li>
         </ul>
@@ -140,20 +194,10 @@
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Smart Hub International Trading. All rights reserved.</span>
-      <span class="status"><span class="dot"></span>Open Sat – Thu, 09:00 – 18:00</span>
+      <span class="row"><span class="dot"></span>Open Saturday – Thursday, 09:00 – 18:00</span>
     </div>
-    <div class="footer-wordmark" aria-hidden="true">SmartHub</div>
   </div>
 </footer>
-
 <script src="js/main.js"></script>
-<script>
-  // Preselect buyer/supplier from ?type=
-  (function () {
-    const t = new URLSearchParams(location.search).get('type');
-    const sel = document.getElementById('type');
-    if (t && sel) [...sel.options].forEach((o) => { if (o.text === t) o.selected = true; });
-  })();
-</script>
 </body>
 </html>

@@ -1,59 +1,71 @@
-// SmartHub — small progressive enhancements. Site works without JS.
+// SmartHub — progressive enhancements. The site works without JS.
 (function () {
-  // Mobile nav
-  const nav = document.querySelector('.nav');
-  const toggle = document.querySelector('.nav-toggle');
-  if (nav && toggle) {
-    toggle.addEventListener('click', () => {
-      const open = nav.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', String(open));
-      document.body.style.overflow = open ? 'hidden' : '';
+  const root = document.documentElement;
+
+  // Theme toggle (initial theme is set by an inline script in <head> to avoid a flash)
+  document.querySelectorAll('.theme-toggle').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const dark = root.classList.toggle('dark');
+      try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+    })
+  );
+
+  // Mobile menu
+  const header = document.querySelector('.site-header');
+  const menuBtn = document.querySelector('.menu-toggle');
+  if (header && menuBtn) {
+    menuBtn.addEventListener('click', () => {
+      const open = header.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
     });
-    document.querySelectorAll('.mobile-menu a').forEach((a) =>
-      a.addEventListener('click', () => {
-        nav.classList.remove('is-open');
-        document.body.style.overflow = '';
-      })
+    header.querySelectorAll('.mobile-nav a').forEach((a) =>
+      a.addEventListener('click', () => header.classList.remove('open'))
     );
   }
 
-  // Reveal on scroll
-  const reveals = document.querySelectorAll('.reveal');
+  // Reveal + chart animations when scrolled into view
+  const targets = document.querySelectorAll('.reveal, [data-animate]');
   if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-visible');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px' }
-    );
-    reveals.forEach((el) => io.observe(el));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    targets.forEach((el) => io.observe(el));
   } else {
-    reveals.forEach((el) => el.classList.add('is-visible'));
+    targets.forEach((el) => el.classList.add('in-view'));
   }
 
-  // Window tabs
-  document.querySelectorAll('[data-tabs]').forEach((win) => {
-    const tabs = win.querySelectorAll('[role="tab"]');
-    const panels = win.querySelectorAll('[role="tabpanel"]');
-    tabs.forEach((tab) =>
-      tab.addEventListener('click', () => {
-        tabs.forEach((t) => t.setAttribute('aria-selected', 'false'));
-        panels.forEach((p) => (p.hidden = true));
-        tab.setAttribute('aria-selected', 'true');
-        const panel = win.querySelector('#' + tab.getAttribute('aria-controls'));
-        if (panel) panel.hidden = false;
-      })
-    );
+  // Tabs (shadcn-style)
+  document.querySelectorAll('[data-tabs]').forEach((group) => {
+    const triggers = group.querySelectorAll('[role="tab"]');
+    const select = (tab) => {
+      triggers.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+      });
+    };
+    triggers.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const next = triggers[(i + (e.key === 'ArrowRight' ? 1 : triggers.length - 1)) % triggers.length];
+        next.focus(); select(next);
+      });
+    });
+    const hash = location.hash.slice(1);
+    const fromHash = hash && group.querySelector(`[aria-controls="panel-${hash}"]`);
+    if (fromHash) select(fromHash);
   });
 
   // Contact form → opens the visitor's mail client (no backend required)
-  const form = document.querySelector('#contact-form');
+  const form = document.getElementById('contact-form');
   if (form) {
+    const t = new URLSearchParams(location.search).get('type');
+    if (t) { const r = form.querySelector(`input[name="type"][value="${t}"]`); if (r) r.checked = true; }
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const d = new FormData(form);
@@ -68,13 +80,11 @@
         '',
         d.get('message'),
       ].join('\n');
-      window.location.href =
-        'mailto:info@smarthub.qa?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      location.href = 'mailto:info@smarthub.qa?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       const note = form.querySelector('.form-status');
       if (note) note.textContent = 'Opening your email app… If nothing happens, write to info@smarthub.qa.';
     });
   }
 
-  // Footer year
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
 })();

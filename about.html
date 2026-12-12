@@ -2,187 +2,276 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <title>About — Smart International Trading</title>
+  <meta name="description" content="Architects of global trade excellence. Our mission, vision, approach and founding team in Doha, Qatar.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About — SmartHub International Trading</title>
-  <meta name="description" content="Architects of global trade excellence. Meet SmartHub — our mission, vision, values and founding team in Doha, Qatar.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<header class="nav">
-  <div class="container">
-    <a href="index.html" class="logo" aria-label="SmartHub home"><span class="logo-mark">S</span>SmartHub</a>
-    <nav class="nav-links" aria-label="Primary">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 10.189V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.188-3.639a2 2 0 0 0-1.624 0L3 14a11.6 11.6 0 0 0 2.81 7.76"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-beef" viewBox="0 0 24 24"><circle cx="12.5" cy="8.5" r="2.5"/><path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z"/><path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Smart International Trading — home"><img class="logo-img" src="assets/logo-white.png" alt="Smart International Trading" width="132" height="30"></a>
+    <nav class="main-nav" aria-label="Primary">
       <a href="index.html">Home</a>
       <a href="about.html" aria-current="page">About</a>
-      <a href="services.html#buyers">Buyers</a>
-      <a href="services.html#suppliers">Suppliers</a>
+      <a href="services.html">Services</a>
+      <a href="services.html#commodities">Commodities</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <div class="nav-actions">
-      <a class="nav-phone" href="tel:+97433007797">+974 3300 7797</a>
-      <a class="btn btn--primary" href="contact.html">Start trading</a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="header-actions">
+      <button class="btn btn-ghost btn-icon theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon sun"><use href="#i-sun"/></svg><svg class="icon moon"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-default" href="contact.html">Get in touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <button class="btn btn-outline btn-icon menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="services.html#commodities">Commodities</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-default" href="contact.html">Get in touch</a>
+  </nav>
 </header>
-<div class="mobile-menu">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="services.html#buyers">Buyers</a>
-  <a href="services.html#suppliers">Suppliers</a>
-  <a href="contact.html">Contact</a>
-  <a class="btn btn--primary" href="contact.html">Start trading</a>
-</div>
 
 <main>
-  <section class="hero hero--left glow glow--orange glow--left">
-    <div class="container">
-      <span class="badge"><span class="dot dot--orange"></span>About SmartHub</span>
-      <h1 class="display-xxl">Architects of global <em>trade</em> excellence.</h1>
-      <p class="subtitle">Smart Hub International Trading is founded on integrity, reliability and innovation — at the forefront of the global import and export landscape, connecting businesses worldwide from Doha, Qatar.</p>
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="container split">
+      <div>
+        <span class="badge badge-outline badge-pill"><span class="dot"></span>About us</span>
+        <h1 class="h1">Architects of global <span class="text-gradient">trade excellence.</span></h1>
+        <p class="lead mt-6">Smart Hub International Trading is founded on integrity, reliability and innovation — at the forefront of the global import and export landscape, connecting businesses worldwide from Doha, Qatar.</p>
+        <div class="actions">
+          <a class="btn btn-default btn-lg" href="#team">Meet the team</a>
+          <a class="btn btn-outline btn-lg" href="services.html">Our services</a>
+        </div>
+      </div>
+      <div class="card reveal" style="padding:16px 0">
+        <div class="card-content">
+<svg class="globe" viewBox="0 0 480 400" role="img" aria-label="Trade routes from Doha to partner ports worldwide">
+  <circle class="sphere" cx="240" cy="200" r="170"/>
+  <ellipse class="grid-line" cx="240" cy="200" rx="120" ry="170"/>
+  <ellipse class="grid-line" cx="240" cy="200" rx="60" ry="170"/>
+  <line class="grid-line" x1="240" y1="30" x2="240" y2="370"/>
+  <ellipse class="grid-line" cx="240" cy="200" rx="170" ry="16"/>
+  <ellipse class="grid-line" cx="240" cy="140" rx="159" ry="14"/>
+  <ellipse class="grid-line" cx="240" cy="260" rx="159" ry="14"/>
+  <ellipse class="grid-line" cx="240" cy="85" rx="120" ry="10"/>
+  <ellipse class="grid-line" cx="240" cy="315" rx="120" ry="10"/>
+  <!-- abstract landmasses -->
+  <path class="land" d="M200 70c30-12 70-8 92 8 14 10 6 26-10 30-18 4-22 18-8 30 16 14 2 30-20 28-20-2-30 14-48 10-22-6-30-30-22-50 6-16-6-22-8-34-2-10 8-18 24-22z"/>
+  <path class="land" d="M262 176c22-4 40 6 44 22 4 18-8 26-6 44 2 20-10 40-28 44-16 4-22-12-20-28 2-14-10-22-12-38-2-20 6-40 22-44z"/>
+  <path class="land" d="M330 110c26-6 52 4 60 22 6 14-6 24-22 24-14 0-20 12-34 10-16-2-22-18-18-32 2-12 4-20 14-24z"/>
+  <path class="land" d="M110 230c18-8 38-2 44 14 6 16-2 34-14 48-10 12-24 14-32 2-10-14-16-30-10-46 2-8 6-14 12-18z"/>
+  <!-- routes from Doha -->
+  <path class="route r1" d="M290 168 Q210 150 140 282"/>
+  <path class="route r2" d="M290 168 Q262 110 232 98"/>
+  <path class="route r3" d="M290 168 Q345 100 382 136"/>
+  <path class="route r4" d="M290 168 Q318 218 282 262"/>
+  <path class="route r5" d="M290 168 Q276 190 260 206"/>
+  <!-- hubs -->
+  <circle class="hub" cx="140" cy="282" r="4"/>
+  <circle class="hub" cx="232" cy="98" r="4"/>
+  <circle class="hub" cx="382" cy="136" r="4"/>
+  <circle class="hub" cx="282" cy="262" r="4"/>
+  <circle class="hub" cx="260" cy="206" r="4"/>
+  <circle class="hq-pulse" cx="290" cy="168" r="6"/>
+  <circle class="hq" cx="290" cy="168" r="6"/>
+  <g style="paint-order:stroke;stroke:var(--background);stroke-width:4px;stroke-linejoin:round">
+    <text class="label label-hq" x="300" y="164">Doha · HQ</text>
+    <text class="label" x="146" y="300">Santos</text>
+    <text class="label" x="190" y="92">Odesa</text>
+    <text class="label" x="350" y="126">Shanghai</text>
+    <text class="label" x="290" y="276">Mombasa</text>
+    <text class="label" x="200" y="222">Addis Ababa</text>
+  </g>
+</svg>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Mission & Vision -->
-  <section class="section">
-    <div class="container">
-      <div class="grid grid-2">
-        <article class="card reveal" style="padding:48px">
-          <span class="eyebrow">Our mission</span>
-          <h2 class="display-lg mt-xl" style="font-size:40px;letter-spacing:-1.2px">Bridge the world with trust and integrity.</h2>
-          <p class="body-md mt-xl">We facilitate seamless global transactions, deliver unparalleled services, and create lasting value for our clients and partners through a commitment to excellence.</p>
-        </article>
-        <article class="card card--elevated reveal" style="padding:48px">
-          <span class="eyebrow">Our vision</span>
-          <h2 class="display-lg mt-xl" style="font-size:40px;letter-spacing:-1.2px">A catalyst for positive change in commerce.</h2>
-          <p class="body-md mt-xl">We aim to build sustainable global relationships, fostering growth, understanding and collaboration across international trade.</p>
-        </article>
+  <!-- Mission / Vision -->
+  <section class="section border-t">
+    <div class="container grid grid-2 gap-lg">
+      <div class="card reveal">
+        <div class="card-header">
+          <div class="icon-box tint-1"><svg class="icon icon-lg"><use href="#i-target"/></svg></div>
+          <span class="small muted mt-4">Our mission</span>
+          <h2 class="h3">Bridge the world with trust and integrity.</h2>
+        </div>
+        <div class="card-content"><p class="muted">We facilitate seamless global transactions, deliver unparalleled services, and create lasting value for our clients and partners through a commitment to excellence.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-header">
+          <div class="icon-box tint-2"><svg class="icon icon-lg"><use href="#i-sparkles"/></svg></div>
+          <span class="small muted mt-4">Our vision</span>
+          <h2 class="h3">A catalyst for positive change in commerce.</h2>
+        </div>
+        <div class="card-content"><p class="muted">We aim to build sustainable global relationships, fostering growth, understanding and collaboration across international trade.</p></div>
       </div>
     </div>
   </section>
 
   <!-- Approach -->
-  <section class="section glow glow--blue glow--right">
+  <section class="section border-t bg-muted">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Our approach</span>
-        <h2 class="display-xl">How we work.</h2>
+        <span class="badge badge-outline">Our approach</span>
+        <h2 class="h2 mt-4">How we work.</h2>
       </div>
       <div class="grid grid-4">
-        <article class="card reveal">
-          <span class="card-num">01</span>
-          <h3 class="heading-sm">Expertise beyond borders</h3>
-          <p class="body-sm">Knowledge that spans regions, regulations and industries.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card-num">02</span>
-          <h3 class="heading-sm">Client-centric philosophy</h3>
-          <p class="body-sm">Every client is a strategic partner; your goals become ours.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card-num">03</span>
-          <h3 class="heading-sm">Innovation as a cornerstone</h3>
-          <p class="body-sm">Smarter processes that make trade simpler and faster.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card-num">04</span>
-          <h3 class="heading-sm">Commitment to excellence</h3>
-          <p class="body-sm">Quality, reliability and follow-through on every shipment.</p>
-        </article>
+        <div class="card card-hover reveal"><div class="card-header"><div class="icon-box"><svg class="icon"><use href="#i-globe"/></svg></div><div class="card-title mt-2">Expertise beyond borders</div><div class="card-description">Knowledge that spans regions, regulations and industries.</div></div></div>
+        <div class="card card-hover reveal"><div class="card-header"><div class="icon-box"><svg class="icon"><use href="#i-handshake"/></svg></div><div class="card-title mt-2">Client-centric philosophy</div><div class="card-description">Every client is a strategic partner; your goals become ours.</div></div></div>
+        <div class="card card-hover reveal"><div class="card-header"><div class="icon-box"><svg class="icon"><use href="#i-zap"/></svg></div><div class="card-title mt-2">Innovation as a cornerstone</div><div class="card-description">Smarter processes that make trade simpler and faster.</div></div></div>
+        <div class="card card-hover reveal"><div class="card-header"><div class="icon-box"><svg class="icon"><use href="#i-star"/></svg></div><div class="card-title mt-2">Commitment to excellence</div><div class="card-description">Quality, reliability and follow-through on every shipment.</div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- DNA -->
-  <section class="section">
+  <!-- SMART -->
+  <section class="section border-t">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Our DNA</span>
-        <h2 class="display-xl">S.M.A.R.T.</h2>
+        <span class="badge badge-outline">Our DNA</span>
+        <h2 class="h2 mt-4">S.M.A.R.T.</h2>
       </div>
-      <div class="dna reveal">
-        <div class="dna-cell"><span class="dna-letter">S</span><div><h3 class="heading-sm">Save</h3><p class="body-sm">Money, time and effort.</p></div></div>
-        <div class="dna-cell"><span class="dna-letter">M</span><div><h3 class="heading-sm">Manage</h3><p class="body-sm">Shipments, orders and supply-chain frequency.</p></div></div>
-        <div class="dna-cell"><span class="dna-letter">A</span><div><h3 class="heading-sm">Access</h3><p class="body-sm">World international supply.</p></div></div>
-        <div class="dna-cell"><span class="dna-letter">R</span><div><h3 class="heading-sm">Robust</h3><p class="body-sm">Your business, through us.</p></div></div>
-        <div class="dna-cell"><span class="dna-letter">T</span><div><h3 class="heading-sm">Timely</h3><p class="body-sm">Order confirmation and delivery.</p></div></div>
+      <div class="smart">
+        <div class="card reveal"><div class="card-header"><span class="letter">S</span><div class="card-title">Save</div><div class="card-description">Money, time and effort.</div></div></div>
+        <div class="card reveal"><div class="card-header"><span class="letter">M</span><div class="card-title">Manage</div><div class="card-description">Shipments, orders and supply-chain frequency.</div></div></div>
+        <div class="card reveal"><div class="card-header"><span class="letter">A</span><div class="card-title">Access</div><div class="card-description">World international supply.</div></div></div>
+        <div class="card reveal"><div class="card-header"><span class="letter">R</span><div class="card-title">Robust</div><div class="card-description">Your business, through us.</div></div></div>
+        <div class="card reveal"><div class="card-header"><span class="letter">T</span><div class="card-title">Timely</div><div class="card-description">Order confirmation and delivery.</div></div></div>
       </div>
     </div>
   </section>
 
   <!-- Team -->
-  <section class="section" id="team">
+  <section class="section border-t bg-muted" id="team">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our expert team</span>
-        <h2 class="display-xl">The founders.</h2>
-        <p class="subtitle">Reach the people behind SmartHub directly.</p>
+      <div class="section-head center reveal">
+        <span class="badge badge-outline">Our expert team</span>
+        <h2 class="h2">Meet the founders.</h2>
+        <p class="lead">Reach the people behind SmartHub directly.</p>
       </div>
       <div class="grid grid-3">
-        <article class="card team-card reveal">
-          <div class="avatar">H</div>
-          <div><h3 class="heading-sm">Hussein Abouelenin</h3><p class="body-sm">Co-Founder</p></div>
-          <div class="team-meta">
-            <a href="tel:+97433007797">+974 3300 7797</a>
-            <a href="mailto:h.abouelenin@smarthub.qa">h.abouelenin@smarthub.qa</a>
+        <div class="card card-hover reveal">
+          <div class="card-header" style="justify-items:center;text-align:center">
+            <span class="avatar lg c1">HA</span>
+            <div class="card-title mt-2">Hussein Abouelenin</div>
+            <span class="badge badge-secondary">Co-Founder</span>
           </div>
-        </article>
-        <article class="card team-card reveal">
-          <div class="avatar">S</div>
-          <div><h3 class="heading-sm">Shehabeldin Khalifa</h3><p class="body-sm">Co-Founder</p></div>
-          <div class="team-meta">
-            <a href="tel:+97430706128">+974 3070 6128</a>
-            <a href="mailto:s.khalifa@smarthub.qa">s.khalifa@smarthub.qa</a>
+          <div class="card-footer bordered" style="flex-direction:column;align-items:stretch">
+            <a class="btn btn-outline" href="tel:+97433007797"><svg class="icon"><use href="#i-phone"/></svg>+974 3300 7797</a>
+            <a class="btn btn-ghost" href="mailto:h.abouelenin@smarthub.qa"><svg class="icon"><use href="#i-mail"/></svg>h.abouelenin@smarthub.qa</a>
           </div>
-        </article>
-        <article class="card team-card reveal">
-          <div class="avatar">M</div>
-          <div><h3 class="heading-sm">Mohammed Elwardaney</h3><p class="body-sm">Co-Founder</p></div>
-          <div class="team-meta">
-            <a href="tel:+3538635537709">+353 86 355 37709</a>
-            <a href="mailto:elwardaney@smarthub.qa">elwardaney@smarthub.qa</a>
+        </div>
+        <div class="card card-hover reveal">
+          <div class="card-header" style="justify-items:center;text-align:center">
+            <span class="avatar lg c2">SK</span>
+            <div class="card-title mt-2">Shehabeldin Khalifa</div>
+            <span class="badge badge-secondary">Co-Founder</span>
           </div>
-        </article>
+          <div class="card-footer bordered" style="flex-direction:column;align-items:stretch">
+            <a class="btn btn-outline" href="tel:+97430706128"><svg class="icon"><use href="#i-phone"/></svg>+974 3070 6128</a>
+            <a class="btn btn-ghost" href="mailto:s.khalifa@smarthub.qa"><svg class="icon"><use href="#i-mail"/></svg>s.khalifa@smarthub.qa</a>
+          </div>
+        </div>
+        <div class="card card-hover reveal">
+          <div class="card-header" style="justify-items:center;text-align:center">
+            <span class="avatar lg c3">ME</span>
+            <div class="card-title mt-2">Mohammed Elwardaney</div>
+            <span class="badge badge-secondary">Co-Founder</span>
+          </div>
+          <div class="card-footer bordered" style="flex-direction:column;align-items:stretch">
+            <a class="btn btn-outline" href="tel:+3538635537709"><svg class="icon"><use href="#i-phone"/></svg>+353 86 355 37709</a>
+            <a class="btn btn-ghost" href="mailto:elwardaney@smarthub.qa"><svg class="icon"><use href="#i-mail"/></svg>elwardaney@smarthub.qa</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--band cta glow glow--blue">
-    <div class="container reveal">
-      <h2 class="display-xxl">Empowering global trade, <em>one connection</em> at a time.</h2>
-      <div class="hero-actions">
-        <a class="btn btn--primary btn--lg" href="contact.html">Talk to our team <span class="arrow">→</span></a>
-        <a class="btn btn--ghost btn--lg" href="services.html">View services</a>
+  <section class="section-sm">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2 class="h2">Empowering global trade, one connection at a time.</h2>
+        <div class="actions">
+          <a class="btn btn-default btn-lg" href="contact.html">Talk to our team <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline btn-lg" href="services.html">View services</a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a href="index.html" class="logo"><span class="logo-mark">S</span>SmartHub</a>
-        <p class="tagline">Smart International Trade — empowering global trade, one connection at a time.</p>
+        <a href="index.html" class="brand"><img class="logo-img" src="assets/logo-white.png" alt="Smart International Trading" width="150" height="34"></a>
+        <p class="small muted mt-4" style="max-width:300px">Empowering global trade, one connection at a time. Import and export from Doha, Qatar.</p>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="about.html#team">Team</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div>
         <h4>Services</h4>
-        <ul><li><a href="services.html#buyers">Buyers</a></li><li><a href="services.html#suppliers">Suppliers</a></li><li><a href="services.html#commodities">Commodities</a></li></ul>
+        <ul><li><a href="services.html#buyers">For buyers</a></li><li><a href="services.html#suppliers">For suppliers</a></li><li><a href="services.html#commodities">Commodities</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>
         <ul>
-          <li>Building 62, Street 794, Zone 53<br>Doha, Qatar</li>
+          <li>Building 62, Street 794, Zone 53, Doha, Qatar</li>
           <li><a href="tel:+97433007797">+974 3300 7797</a></li>
           <li><a href="mailto:info@smarthub.qa">info@smarthub.qa</a></li>
         </ul>
@@ -190,12 +279,10 @@
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Smart Hub International Trading. All rights reserved.</span>
-      <span class="status"><span class="dot"></span>Open Sat – Thu, 09:00 – 18:00</span>
+      <span class="row"><span class="dot"></span>Open Saturday – Thursday, 09:00 – 18:00</span>
     </div>
-    <div class="footer-wordmark" aria-hidden="true">SmartHub</div>
   </div>
 </footer>
-
 <script src="js/main.js"></script>
 </body>
 </html>
