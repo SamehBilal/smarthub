@@ -36,6 +36,27 @@
     targets.forEach((el) => el.classList.add('in-view'));
   }
 
+  // Hero stage: tilt slightly toward the pointer
+  const stage = document.querySelector('[data-tilt]');
+  const fine = matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (stage && fine) {
+    const preview = stage.querySelector('.preview');
+    const hero = stage.closest('section');
+    preview.addEventListener('animationend', () => {
+      hero.addEventListener('mousemove', (e) => {
+        const r = hero.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        preview.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg');
+        preview.style.setProperty('--rx', (-y * 5).toFixed(2) + 'deg');
+      });
+      hero.addEventListener('mouseleave', () => {
+        preview.style.setProperty('--ry', '0deg');
+        preview.style.setProperty('--rx', '0deg');
+      });
+    }, { once: true });
+  }
+
   // Tabs (shadcn-style)
   document.querySelectorAll('[data-tabs]').forEach((group) => {
     const triggers = group.querySelectorAll('[role="tab"]');

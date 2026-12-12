@@ -83,10 +83,11 @@
 
 <main>
   <!-- ============ Hero ============ -->
-  <section class="hero">
+  <section class="hero hero-3d">
     <div class="hero-grid-bg"></div>
-    <div class="container">
-      <div class="hero-center">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-layout">
+      <div class="hero-copy">
         <a class="badge badge-outline badge-pill" href="services.html"><span class="dot dot-ping"></span>Import &amp; export from Doha, Qatar <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
         <h1 class="h1">Your gateway to <span class="text-gradient">global trade.</span></h1>
         <p class="lead">Smart International Trading connects buyers and suppliers across borders — sourcing, representation, registration and logistics, handled by one team.</p>
@@ -94,10 +95,17 @@
           <a class="btn btn-default btn-lg" href="contact.html">Start trading <svg class="icon"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-outline btn-lg" href="services.html">Explore services</a>
         </div>
+        <ul class="pills" aria-label="Highlights">
+          <li class="badge badge-outline badge-pill"><svg class="icon icon-sm"><use href="#i-pin"/></svg>Doha HQ</li>
+          <li class="badge badge-outline badge-pill"><svg class="icon icon-sm"><use href="#i-handshake"/></svg>Buyers &amp; suppliers</li>
+          <li class="badge badge-outline badge-pill"><svg class="icon icon-sm"><use href="#i-box"/></svg>8+ commodities</li>
+          <li class="badge badge-outline badge-pill"><svg class="icon icon-sm"><use href="#i-ship"/></svg>End-to-end logistics</li>
+        </ul>
       </div>
 
-      <!-- Dashboard preview -->
-      <div class="preview reveal" aria-label="Example of how SmartHub tracks your trade">
+      <!-- Dashboard preview, tilted in 3D -->
+      <div class="stage" data-tilt>
+      <div class="preview" aria-label="Example of how SmartHub tracks your trade">
         <div class="preview-bar">
           <div class="preview-dots"><i></i><i></i><i></i></div>
           <div class="preview-url"><svg class="icon icon-sm"><use href="#i-lock"/></svg>smarthub.qa/trade-desk</div>
@@ -191,6 +199,7 @@
           </div>
         </div>
       </div>
+      </div>
     </div>
   </section>
 
@@ -240,7 +249,7 @@
         <p class="lead">A worldwide network of distribution channels, combined with deep knowledge of regional preferences, regulations and market dynamics.</p>
       </div>
 
-      <div class="bento">
+      <div class="bento lined">
         <div class="card reveal">
           <div class="card-header">
             <div class="icon-box tint-3"><svg class="icon icon-lg"><use href="#i-globe"/></svg></div>

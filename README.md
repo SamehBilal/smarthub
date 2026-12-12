@@ -7,7 +7,8 @@ with light and dark mode. Content and the logo come from the old site.
 Plain static HTML/CSS/JS with no build step and no framework.
 
 ```
-index.html       Home: hero, sample trade dashboard (globe, charts, table), commodities, process, S.M.A.R.T.
+index.html       Home: 3D-tilted hero dashboard (globe, charts, table; tilts toward the cursor), commodities,
+                 lined feature grid, process, S.M.A.R.T.
 about.html       Mission, vision, approach, S.M.A.R.T., founders
 services.html    Buyers / Suppliers tabs and commodities (services.html#suppliers opens that tab)
 contact.html     Contact form (opens the visitor's email app to info@smarthub.qa), details and map
