@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  Source for assets/og-image.png (1200×630 social share card).
+  Re-render after editing: with the local server running (node .claude/serve.js), run
+    powershell -File assets/og/render.ps1
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SmartHub share card</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: oklch(0.145 0 0); --fg: oklch(0.985 0 0); --muted: oklch(0.708 0 0);
+    --border: oklch(1 0 0 / 12%); --card: oklch(0.205 0 0);
+    --c1: oklch(0.488 0.243 264.376); --c2: oklch(0.696 0.17 162.48); --c3: oklch(0.769 0.188 70.08);
+    --c4: oklch(0.627 0.265 303.9); --c5: oklch(0.645 0.246 16.439);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; background: var(--bg); color: var(--fg);
+    font-family: "Geist", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse 70% 80% at 78% 45%, #000 20%, transparent 75%);
+  }
+  .glow {
+    position: absolute; right: -80px; top: 40px; width: 720px; height: 560px;
+    background: radial-gradient(closest-side, oklch(0.696 0.17 162.48 / 0.28), transparent); filter: blur(10px);
+  }
+  .copy { position: absolute; left: 72px; top: 64px; width: 600px; }
+  .logo { height: 46px; display: block; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 10px; margin-top: 60px;
+    padding: 8px 16px; border: 1px solid var(--border); border-radius: 999px;
+    font-size: 20px; font-weight: 500; color: var(--fg); background: oklch(1 0 0 / 4%);
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 0 5px oklch(0.696 0.17 162.48 / 0.25); }
+  h1 { margin-top: 24px; font-size: 76px; line-height: 1.02; font-weight: 700; letter-spacing: -0.04em; }
+  h1 span { background: linear-gradient(90deg, var(--fg), oklch(0.985 0 0 / 0.5)); -webkit-background-clip: text; color: transparent; }
+  p { margin-top: 22px; font-size: 25px; line-height: 1.45; color: var(--muted); width: 540px; }
+  .foot {
+    position: absolute; left: 72px; width: 540px; bottom: 48px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 21px; color: var(--muted); padding-top: 22px; border-top: 1px solid var(--border);
+  }
+  .foot b { color: var(--fg); font-weight: 600; }
+  .chips { display: flex; gap: 10px; }
+  .chip { padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; font-size: 18px; color: var(--fg); }
+
+  /* tilted dashboard card with the globe */
+  .stage { position: absolute; left: 690px; top: 70px; perspective: 1800px; }
+  .panel {
+    width: 600px; border: 1px solid var(--border); border-radius: 22px; background: var(--card);
+    padding: 22px 22px 10px; transform-origin: 0 50%;
+    transform: rotateX(22deg) rotateY(-24deg) rotateZ(8deg);
+    box-shadow: 0 50px 100px -20px rgb(0 0 0 / 0.7);
+  }
+  .panel-head { display: flex; justify-content: space-between; align-items: center; }
+  .panel-head strong { font-size: 22px; font-weight: 600; }
+  .panel-head small { display: block; font-size: 16px; color: var(--muted); margin-top: 2px; }
+  .live { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; border: 1px solid var(--border); border-radius: 8px; padding: 4px 10px; }
+  .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--c2); }
+  svg { display: block; width: 100%; height: auto; }
+  .sphere { fill: oklch(0.269 0 0 / 0.7); stroke: var(--border); }
+  .gl { fill: none; stroke: var(--border); }
+  .land { fill: oklch(0.985 0 0 / 0.1); }
+  .route { fill: none; stroke-width: 2.2; stroke-dasharray: 7 7; stroke-linecap: round; }
+  .hub { fill: var(--card); stroke: var(--fg); stroke-width: 2.5; }
+  .lbl { font: 500 13px Geist, sans-serif; fill: var(--muted); paint-order: stroke; stroke: var(--card); stroke-width: 4px; }
+  .lbl-hq { fill: var(--fg); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow"></div>
+
+  <div class="stage">
+    <div class="panel">
+      <div class="panel-head">
+        <div><strong>Global trade network</strong><small>Routes from our Doha hub</small></div>
+        <span class="live"><i></i>Live</span>
+      </div>
+      <svg viewBox="0 0 480 400">
+        <circle class="sphere" cx="240" cy="200" r="170"/>
+        <ellipse class="gl" cx="240" cy="200" rx="120" ry="170"/><ellipse class="gl" cx="240" cy="200" rx="60" ry="170"/>
+        <line class="gl" x1="240" y1="30" x2="240" y2="370"/>
+        <ellipse class="gl" cx="240" cy="200" rx="170" ry="16"/><ellipse class="gl" cx="240" cy="140" rx="159" ry="14"/>
+        <ellipse class="gl" cx="240" cy="260" rx="159" ry="14"/><ellipse class="gl" cx="240" cy="85" rx="120" ry="10"/>
+        <ellipse class="gl" cx="240" cy="315" rx="120" ry="10"/>
+        <path class="land" d="M200 70c30-12 70-8 92 8 14 10 6 26-10 30-18 4-22 18-8 30 16 14 2 30-20 28-20-2-30 14-48 10-22-6-30-30-22-50 6-16-6-22-8-34-2-10 8-18 24-22z"/>
+        <path class="land" d="M262 176c22-4 40 6 44 22 4 18-8 26-6 44 2 20-10 40-28 44-16 4-22-12-20-28 2-14-10-22-12-38-2-20 6-40 22-44z"/>
+        <path class="land" d="M330 110c26-6 52 4 60 22 6 14-6 24-22 24-14 0-20 12-34 10-16-2-22-18-18-32 2-12 4-20 14-24z"/>
+        <path class="land" d="M110 230c18-8 38-2 44 14 6 16-2 34-14 48-10 12-24 14-32 2-10-14-16-30-10-46 2-8 6-14 12-18z"/>
+        <path class="route" stroke="var(--c1)" d="M290 168 Q210 150 140 282"/>
+        <path class="route" stroke="var(--c2)" d="M290 168 Q262 110 232 98"/>
+        <path class="route" stroke="var(--c3)" d="M290 168 Q345 100 382 136"/>
+        <path class="route" stroke="var(--c4)" d="M290 168 Q318 218 282 262"/>
+        <path class="route" stroke="var(--c5)" d="M290 168 Q276 190 260 206"/>
+        <circle class="hub" cx="140" cy="282" r="5"/><circle class="hub" cx="232" cy="98" r="5"/>
+        <circle class="hub" cx="382" cy="136" r="5"/><circle class="hub" cx="282" cy="262" r="5"/><circle class="hub" cx="260" cy="206" r="5"/>
+        <circle cx="290" cy="168" r="16" fill="none" stroke="var(--fg)" stroke-opacity=".3"/>
+        <circle cx="290" cy="168" r="7" fill="var(--fg)"/>
+        <text class="lbl lbl-hq" x="302" y="163">Doha · HQ</text>
+        <text class="lbl" x="146" y="301">Santos</text><text class="lbl" x="188" y="92">Odesa</text>
+        <text class="lbl" x="346" y="125">Shanghai</text><text class="lbl" x="290" y="277">Mombasa</text>
+        <text class="lbl" x="196" y="224">Addis Ababa</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="copy">
+    <img class="logo" src="../logo-white.png" alt="Smart International Trading">
+    <span class="badge"><span class="dot"></span>Import &amp; export from Doha, Qatar</span>
+    <h1>Your gateway to <span>global trade.</span></h1>
+    <p>Connecting buyers and suppliers worldwide: sourcing, registration and logistics.</p>
+  </div>
+
+  <div class="foot">
+    <span><b>smarthub.qa</b> · +974 3300 7797</span>
+  </div>
+</body>
+</html>

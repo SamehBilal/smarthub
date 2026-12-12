@@ -24,6 +24,20 @@ node .claude/serve.js
 ```
 Then open http://localhost:4173. The icons are an inline SVG sprite, so the pages also work when opened directly from disk.
 
+## Social sharing (WhatsApp, Messenger, Facebook, LinkedIn, X)
+
+Every page has Open Graph and Twitter Card tags, a canonical URL and an Apple touch icon. The home page also has
+schema.org Organization data. All pages share one card image: `assets/og-image.png` (1200×630 PNG, about 150 KB, under WhatsApp's
+~300 KB limit).
+
+- The tags use absolute URLs on **https://smarthub.qa/**. If the site is hosted on a different domain, replace
+  `https://smarthub.qa/` in the four pages.
+- To change the card, edit `assets/og/og-image.html`, start the local server, then run
+  `powershell -File assets/og/render.ps1`. It also renders `assets/apple-touch-icon.png`.
+- WhatsApp and Facebook cache previews. After deploying, paste the URL into the
+  [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) and click **Scrape Again**. Messenger and
+  WhatsApp use the same data. Previews only work once the site is live on a public HTTPS URL.
+
 ## Editing shared parts
 
 The header, footer, icon sprite and globe are copied into each page. If you change one, change it on all four pages.
