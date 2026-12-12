@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — SmartHub International Trading</title>
+  <meta name="description" content="Get in touch with SmartHub in Doha, Qatar. Building 62, Street 794, Zone 53. +974 3300 7797 · info@smarthub.qa">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="SmartHub home"><span class="logo-mark">S</span>SmartHub</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html#buyers">Buyers</a>
+      <a href="services.html#suppliers">Suppliers</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+97433007797">+974 3300 7797</a>
+      <a class="btn btn--primary" href="contact.html">Start trading</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html#buyers">Buyers</a>
+  <a href="services.html#suppliers">Suppliers</a>
+  <a href="contact.html">Contact</a>
+  <a class="btn btn--primary" href="contact.html">Start trading</a>
+</div>
+
+<main>
+  <section class="hero hero--left glow glow--green glow--left" style="padding-bottom:48px">
+    <div class="container">
+      <span class="badge"><span class="dot dot--pulse"></span>We reply as soon as possible</span>
+      <h1 class="display-xxl">Let's <em>talk</em> trade.</h1>
+      <p class="subtitle">Get in touch with us if you have any queries and we will get back to you as soon as possible.</p>
+    </div>
+  </section>
+
+  <section class="section" style="border-top:0;padding-top:48px">
+    <div class="container split" style="align-items:start">
+      <form id="contact-form" class="card reveal" style="padding:32px">
+        <h2 class="heading-md">Send us a message</h2>
+        <div class="form">
+          <div class="form-row">
+            <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label for="company">Company</label><input class="input" id="company" name="company" autocomplete="organization" placeholder="Company name"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
+            <div class="field"><label for="phone">Phone</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+974"></div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="type">I am a</label>
+              <select class="input select" id="type" name="type">
+                <option>Buyer</option>
+                <option>Supplier</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="commodity">Commodity</label>
+              <select class="input select" id="commodity" name="commodity">
+                <option value="">Select…</option>
+                <option>Sugar</option><option>Urea</option><option>Coffee</option><option>Tea</option>
+                <option>White corn</option><option>Yellow corn</option><option>Sesame</option><option>Livestock</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="message">Message</label><textarea class="textarea" id="message" name="message" required placeholder="Quantities, destination, timelines…"></textarea></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+            <p class="form-note form-status">Submitting opens your email app addressed to info@smarthub.qa.</p>
+            <button class="btn btn--primary" type="submit">Submit now <span class="arrow">→</span></button>
+          </div>
+        </div>
+      </form>
+
+      <div class="reveal">
+        <dl class="contact-list">
+          <div class="contact-item"><dt>Address</dt><dd>Building 62, Street 794, Zone 53<small>Doha, Qatar</small></dd></div>
+          <div class="contact-item"><dt>Call us</dt><dd><a href="tel:+97433007797">+974 3300 7797</a></dd></div>
+          <div class="contact-item"><dt>Mail us</dt><dd><a href="mailto:info@smarthub.qa">info@smarthub.qa</a></dd></div>
+          <div class="contact-item"><dt>Opening</dt><dd><span class="status"><span class="dot"></span>Sat – Thu, 09:00 – 18:00</span><small>Friday — closed</small></dd></div>
+        </dl>
+
+        <div class="window mt-xl">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span class="mono" style="color:var(--charcoal)">location</span></div>
+          <div class="window-body">
+<pre><span class="tok-k">city</span>     <span class="tok-s">"Doha"</span>
+<span class="tok-k">country</span>  <span class="tok-s">"Qatar"</span>
+<span class="tok-k">zone</span>     <span class="tok-n">53</span>
+<span class="tok-k">street</span>   <span class="tok-n">794</span>
+<span class="tok-k">building</span> <span class="tok-n">62</span>
+<span class="tok-k">tz</span>       <span class="tok-b">"GMT+3"</span></pre>
+          </div>
+        </div>
+        <a class="btn btn--ghost mt-xl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zone+53+Street+794+Building+62+Doha+Qatar">Open in Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">S</span>SmartHub</a>
+        <p class="tagline">Smart International Trade — empowering global trade, one connection at a time.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="services.html#buyers">Buyers</a></li><li><a href="services.html#suppliers">Suppliers</a></li><li><a href="services.html#commodities">Commodities</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Building 62, Street 794, Zone 53<br>Doha, Qatar</li>
+          <li><a href="tel:+97433007797">+974 3300 7797</a></li>
+          <li><a href="mailto:info@smarthub.qa">info@smarthub.qa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Smart Hub International Trading. All rights reserved.</span>
+      <span class="status"><span class="dot"></span>Open Sat – Thu, 09:00 – 18:00</span>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">SmartHub</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Preselect buyer/supplier from ?type=
+  (function () {
+    const t = new URLSearchParams(location.search).get('type');
+    const sel = document.getElementById('type');
+    if (t && sel) [...sel.options].forEach((o) => { if (o.text === t) o.selected = true; });
+  })();
+</script>
+</body>
+</html>
